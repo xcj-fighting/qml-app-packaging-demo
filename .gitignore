@@ -1,0 +1,16 @@
+# CMake 构建目录（包括 Qt 自动生成的文件、部署目录和 CPack 产物）
+/build/
+/build-*/
+/cmake-build-*/
+
+# 本机的 CMake 和 Qt Creator 配置
+/CMakeUserPresets.json
+/.qtcreator/
+/CMakeLists.txt.user
+/CMakeLists.txt.user.*
+
+# 编辑器缓存和系统文件
+/.vs/
+/.cache/clangd/
+.DS_Store
+Thumbs.db
